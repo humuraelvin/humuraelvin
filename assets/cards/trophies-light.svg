@@ -51,11 +51,11 @@
   <rect x="642" y="66" width="190" height="150" rx="14" fill="#f5f5f7" stroke="#d2d2d7"/>
   <circle cx="737.0" cy="118" r="30" fill="none" stroke="#e5e5ea" stroke-width="6"/>
   <circle class="ring" cx="737.0" cy="118" r="30" fill="none" stroke="#B25000" stroke-width="6" stroke-linecap="round"
-          stroke-dasharray="188.5" stroke-dashoffset="139.5" transform="rotate(-90 737.0 118)"
+          stroke-dasharray="188.5" stroke-dashoffset="140.1" transform="rotate(-90 737.0 118)"
           style="animation: ring3 1.2s cubic-bezier(.2,.8,.2,1) 0.54s both"/>
   <text x="737.0" y="125" font-size="20" font-weight="700" text-anchor="middle" fill="#B25000">S</text>
   <text x="737.0" y="180" font-size="14" font-weight="600" text-anchor="middle" fill="#1d1d1f">Stars</text>
-  <text x="737.0" y="200" font-size="12" text-anchor="middle" fill="#6e6e73">278</text>
+  <text x="737.0" y="200" font-size="12" text-anchor="middle" fill="#6e6e73">277</text>
 </g>
 <g class="fade" style="animation-delay:0.32s">
   <rect x="24" y="232" width="190" height="150" rx="14" fill="#f5f5f7" stroke="#d2d2d7"/>
