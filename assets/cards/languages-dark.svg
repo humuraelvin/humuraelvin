@@ -13,40 +13,40 @@
 <clipPath id="barclip"><rect x="24" y="66" width="808" height="12" rx="6"/></clipPath>
 <rect x="24" y="66" width="808" height="12" rx="6" fill="#21262d"/>
 <g clip-path="url(#barclip)"><g class="bar">
-<rect x="24.00" y="66" width="314.79" height="12" fill="#f1e05a"/>
-<rect x="338.29" y="66" width="148.83" height="12" fill="#3572A5"/>
-<rect x="486.62" y="66" width="119.00" height="12" fill="#3178c6"/>
-<rect x="605.12" y="66" width="72.55" height="12" fill="#b07219"/>
-<rect x="677.17" y="66" width="53.15" height="12" fill="#4F5D95"/>
-<rect x="729.82" y="66" width="41.52" height="12" fill="#f34b7d"/>
-<rect x="770.85" y="66" width="13.21" height="12" fill="#555555"/>
-<rect x="783.56" y="66" width="10.08" height="12" fill="#89e051"/>
-<rect x="793.14" y="66" width="39.36" height="12" fill="#8E8E93"/>
+<rect x="24.00" y="66" width="298.57" height="12" fill="#f1e05a"/>
+<rect x="322.07" y="66" width="150.15" height="12" fill="#3178c6"/>
+<rect x="471.72" y="66" width="148.83" height="12" fill="#3572A5"/>
+<rect x="620.06" y="66" width="67.70" height="12" fill="#b07219"/>
+<rect x="687.25" y="66" width="45.19" height="12" fill="#4F5D95"/>
+<rect x="731.94" y="66" width="41.52" height="12" fill="#f34b7d"/>
+<rect x="772.96" y="66" width="13.21" height="12" fill="#555555"/>
+<rect x="785.68" y="66" width="10.08" height="12" fill="#89e051"/>
+<rect x="795.26" y="66" width="37.24" height="12" fill="#8E8E93"/>
 </g></g>
 <g class="fade" style="animation-delay:0.50s">
   <circle cx="30.0" cy="111" r="6" fill="#f1e05a"/>
   <text x="44.0" y="116" font-size="14" font-weight="500" fill="#e6edf3">JavaScript</text>
-  <text x="269.3333333333333" y="116" font-size="13" text-anchor="end" fill="#8b949e">38.9%</text>
+  <text x="269.3333333333333" y="116" font-size="13" text-anchor="end" fill="#8b949e">36.9%</text>
 </g>
 <g class="fade" style="animation-delay:0.56s">
-  <circle cx="299.3333333333333" cy="111" r="6" fill="#3572A5"/>
-  <text x="313.3333333333333" y="116" font-size="14" font-weight="500" fill="#e6edf3">Python</text>
-  <text x="538.6666666666666" y="116" font-size="13" text-anchor="end" fill="#8b949e">18.4%</text>
+  <circle cx="299.3333333333333" cy="111" r="6" fill="#3178c6"/>
+  <text x="313.3333333333333" y="116" font-size="14" font-weight="500" fill="#e6edf3">TypeScript</text>
+  <text x="538.6666666666666" y="116" font-size="13" text-anchor="end" fill="#8b949e">18.5%</text>
 </g>
 <g class="fade" style="animation-delay:0.62s">
-  <circle cx="568.6666666666666" cy="111" r="6" fill="#3178c6"/>
-  <text x="582.6666666666666" y="116" font-size="14" font-weight="500" fill="#e6edf3">TypeScript</text>
-  <text x="808.0" y="116" font-size="13" text-anchor="end" fill="#8b949e">14.7%</text>
+  <circle cx="568.6666666666666" cy="111" r="6" fill="#3572A5"/>
+  <text x="582.6666666666666" y="116" font-size="14" font-weight="500" fill="#e6edf3">Python</text>
+  <text x="808.0" y="116" font-size="13" text-anchor="end" fill="#8b949e">18.4%</text>
 </g>
 <g class="fade" style="animation-delay:0.68s">
   <circle cx="30.0" cy="141" r="6" fill="#b07219"/>
   <text x="44.0" y="146" font-size="14" font-weight="500" fill="#e6edf3">Java</text>
-  <text x="269.3333333333333" y="146" font-size="13" text-anchor="end" fill="#8b949e">8.9%</text>
+  <text x="269.3333333333333" y="146" font-size="13" text-anchor="end" fill="#8b949e">8.3%</text>
 </g>
 <g class="fade" style="animation-delay:0.74s">
   <circle cx="299.3333333333333" cy="141" r="6" fill="#4F5D95"/>
   <text x="313.3333333333333" y="146" font-size="14" font-weight="500" fill="#e6edf3">PHP</text>
-  <text x="538.6666666666666" y="146" font-size="13" text-anchor="end" fill="#8b949e">6.5%</text>
+  <text x="538.6666666666666" y="146" font-size="13" text-anchor="end" fill="#8b949e">5.5%</text>
 </g>
 <g class="fade" style="animation-delay:0.80s">
   <circle cx="568.6666666666666" cy="141" r="6" fill="#f34b7d"/>
@@ -66,6 +66,6 @@
 <g class="fade" style="animation-delay:0.98s">
   <circle cx="568.6666666666666" cy="171" r="6" fill="#8E8E93"/>
   <text x="582.6666666666666" y="176" font-size="14" font-weight="500" fill="#e6edf3">Other</text>
-  <text x="808.0" y="176" font-size="13" text-anchor="end" fill="#8b949e">4.8%</text>
+  <text x="808.0" y="176" font-size="13" text-anchor="end" fill="#8b949e">4.5%</text>
 </g>
 </svg>
